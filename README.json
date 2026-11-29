@@ -93,7 +93,7 @@
                 "open_issues": 57,
                 "owner": "qfish",
                 "repo": "XAlign",
-                "stars": 2840,
+                "stars": 2839,
                 "topics": [
                   "xalign",
                   "xcode-extension",
@@ -412,7 +412,7 @@
                 "open_issues": 14,
                 "owner": "glideapps",
                 "repo": "quicktype-xcode",
-                "stars": 1667,
+                "stars": 1668,
                 "topics": [
                   "cpp",
                   "json",
@@ -2368,7 +2368,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T09:13:43.249Z",
+    "last_updated": "2026-11-29T09:09:08.766Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome native Xcode extensions.",
