@@ -16,7 +16,7 @@ Please submit a pull request to improve this file. Thank you to all contributors
 
 ### Formatters
 
-* [SwiftFormat](https://github.com/nicklockwood/SwiftFormat) ⭐ 8,961 | 🐛 297 | 🌐 Swift | 📅 2026-11-27 - A code library and command-line formatting tool for reformatting Swift code
+* [SwiftFormat](https://github.com/nicklockwood/SwiftFormat) ⭐ 8,962 | 🐛 298 | 🌐 Swift | 📅 2026-11-27 - A code library and command-line formatting tool for reformatting Swift code
 * [XAlign](https://github.com/qfish/XAlign) ⭐ 2,839 | 🐛 57 | 🌐 Objective-C | 📅 2021-12-08 - An amazing Xcode Source Editor extension to align regular code.
 * [Swimat](https://github.com/Jintin/Swimat) ⚠️ Archived - An Xcode formatter plug-in to format your swift code
 * [Alignment](https://github.com/tid-kijyun/XcodeSourceEditorExtension-Alignment) ⭐ 216 | 🐛 4 | 🌐 Swift | 📅 2020-11-23 -This Xcode source editor extension align your assignment statement.
@@ -27,7 +27,7 @@ Please submit a pull request to improve this file. Thank you to all contributors
 * [CleanHeaders-Xcode](https://github.com/insanoid/CleanHeaders-Xcode) ⭐ 91 | 🐛 0 | 🌐 Objective-C | 📅 2016-10-28 - A Xcode Source Editor Extension to sort your header imports and remove duplicates, similar to iSort.
 * [LinesSorter](https://github.com/V8tr/LinesSorter-Xcode-Extension) ⭐ 76 | 🐛 3 | 🌐 Swift | 📅 2024-05-03 - LinesSorter helps you keep your import statements and long code lists organized and uniform. Easy to install: no need to hack Xcode.
 * [strimmer](https://github.com/squarefrog/strimmer) ⭐ 29 | 🐛 1 | 🌐 Swift | 📅 2016-10-25 - Strimmer is an Xcode 8 Source Code Extension that quickly strips all trailing whitespace from the current file.
-* [Imp😈](https://github.com/shalamowww/imp) ⭐ 28 | 🐛 0 | 🌐 Swift | 📅 2018-02-28 - Sorting imports in Xcode files has never been that fun and easy
+* [Imp😈](https://github.com/shalamowww/imp) ⭐ 28 | 🐛 0 | 🌐 Rust | 📅 2026-11-29 - Sorting imports in Xcode files has never been that fun and easy
 * [PPImportArrangerExtension](https://github.com/VernonVan/PPImportArrangerExtension) ⭐ 10 | 🐛 0 | 🌐 Objective-C | 📅 2018-04-27 - A Xcode Source Editor Extension to arrange current file's all #import lines, support Objective-C、Swift、C.
 * [xcsort](http://apps.brrm.ru/xcsort/) - Sort text or code lines from a text selection. An Xcode extension by [battlmonstr](https://github.com/battlmonstr).
 
@@ -125,7 +125,7 @@ Please submit a pull request to improve this file. Thank you to all contributors
 ### Uncategorized
 
 * [XVim2](https://github.com/XVimProject/XVim2) ⭐ 2,282 | 🐛 98 | 🌐 Objective-C | 📅 2023-01-14 - Vim key-bindings for Xcode.
-* [SwiftPlantUML](https://github.com/MarcoEidinger/SwiftPlantUML-Xcode-Extension) ⭐ 455 | 🐛 1 | 🌐 Swift | 📅 2024-01-02 - Xcode Extension for generating class diagrams from Swift code (powered by PlantUML). View and modify those generated diagrams in your browser.
+* [SwiftPlantUML](https://github.com/MarcoEidinger/SwiftPlantUML-Xcode-Extension) ⭐ 456 | 🐛 1 | 🌐 Swift | 📅 2024-01-02 - Xcode Extension for generating class diagrams from Swift code (powered by PlantUML). View and modify those generated diagrams in your browser.
 * [EmojifySourceEditorExtension](https://github.com/bhargavg/EmojifySourceEditorExtension) ⭐ 30 | 🐛 0 | 🌐 Swift | 📅 2016-06-15 - A Proof-Of-Concept implementation of the new Xcode Source Editor Extension
 * [CwlWhitespace](https://github.com/mattgallagher/CwlWhitespace) ⭐ 26 | 🐛 1 | 🌐 Swift | 📅 2018-10-24 - The first command uses multiple selections to select every text range in your file that it believes is violating a whitespace rule. If a line contains a zero-length problem (missing whitespace or missing indent) then the whole line will be selected.
 * [FBXCodeExtension](https://github.com/flybrotherlixiang/FBXCodeExtension) ⭐ 18 | 🐛 1 | 🌐 Swift | 📅 2017-05-16 - An Xcode Source Editor Extension providing convenient line manipulation such like **line deletion** and **duplication**.
@@ -142,4 +142,4 @@ Please submit a pull request to improve this file. Thank you to all contributors
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
